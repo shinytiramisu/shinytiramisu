@@ -1,6 +1,7 @@
 # Tiramisu
 
 Open-source contributor. I build simple, free tools to solve everyday problems.
+Each line of code is written by a real human :)
 
 ---
 
